@@ -1,1 +1,1 @@
-<a href="https://ibb.co/i0AooS"><img src="https://drive.google.com/file/d/1p-2pRrqs3PnRwNxxufFdacjSDCFoqskS/view?usp=sharing" alt="Website_architecture_diagram" border="0"></a>
+<a href="https://ibb.co/i0AooS"><img src="https://preview.ibb.co/g4QM8S/Website_architecture_diagram.jpg" alt="Website_architecture_diagram" border="0"></a>
